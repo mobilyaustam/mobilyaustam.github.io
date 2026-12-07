@@ -39,6 +39,11 @@ English summary: Mobilya Ustam is a furniture assembly service based in Çorlu, 
 - [Çorlu Mobilya Ustası](https://mobilyaustam.github.io/corlu/): Çorlu'nun 26 mahallesindeki hizmet kapsamı
 - [Hizmet Bölgeleri](https://mobilyaustam.github.io/bolgeler/): Hizmet verilen ilçe ve bölgeler
 - [Galeri](https://mobilyaustam.github.io/galeri/): Tamamlanan işlerden fotoğraflar
+- [6 Kapaklı Çizgi Desenli Aynalı Gardırop Kurulumu](https://mobilyaustam.github.io/galeri/6-kapakli-cizgi-desenli-aynali-gardirop-kurulumu/): Tamamlanan iş ve adım adım kurulum anlatımı
+- [Kemer Kapaklı Yatak Odası Takımı Kurulumu](https://mobilyaustam.github.io/galeri/kemer-kapakli-yatak-odasi-takimi-kurulumu/): Tamamlanan iş ve adım adım kurulum anlatımı
+- [Banyo Lavabo Dolabı ve Aynalı Dolap Kurulumu](https://mobilyaustam.github.io/galeri/banyo-lavabo-dolabi-kurulumu/): Tamamlanan iş ve adım adım kurulum anlatımı
+- [10 Kapaklı Kemer Desenli Aynalı Gardırop Kurulumu](https://mobilyaustam.github.io/galeri/10-kapakli-kemer-desenli-aynali-gardirop-kurulumu/): Tamamlanan iş ve adım adım kurulum anlatımı
+- [Sürgülü Aynalı Gardırop ve Karyola Kurulumu](https://mobilyaustam.github.io/galeri/surgulu-aynali-gardirop-ve-yatak-kurulumu/): Tamamlanan iş ve adım adım kurulum anlatımı
 - [Parlak Beyaz Aynalı Gardırop Kurulumu](https://mobilyaustam.github.io/galeri/parlak-beyaz-aynali-gardirop-kurulumu/): Tamamlanan iş ve adım adım kurulum anlatımı
 - [L Tipi Köşe Gardırop Kurulumu](https://mobilyaustam.github.io/galeri/kose-gardirop-kurulumu/): Tamamlanan iş ve adım adım kurulum anlatımı
 - [5 Kapaklı Aynalı Gardırop Kurulumu](https://mobilyaustam.github.io/galeri/5-kapakli-aynali-gardirop-kurulumu/): Tamamlanan iş ve adım adım kurulum anlatımı

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mobilyaustam.github.io/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://mobilyaustam.github.io/hizmetler/</loc>
@@ -39,12 +39,44 @@
   </url>
   <url>
     <loc>https://mobilyaustam.github.io/galeri/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/cizgili-gardirop.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/kemer-kapakli-yatak-odasi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/banyo-lavabo-dolabi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/uzun-kemer-gardirop-usta.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/surgulu-aynali-gardirop.jpg</image:loc></image:image>
     <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/wardrobe1.jpg</image:loc></image:image>
     <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/wardrobe2.jpg</image:loc></image:image>
     <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/wardrobe3.jpg</image:loc></image:image>
     <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/wardrobe_mirror.jpg</image:loc></image:image>
     <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/desk-and-wardrobe.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mobilyaustam.github.io/galeri/6-kapakli-cizgi-desenli-aynali-gardirop-kurulumu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/cizgili-gardirop.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/cizgili-gardirop-acik.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mobilyaustam.github.io/galeri/kemer-kapakli-yatak-odasi-takimi-kurulumu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/kemer-kapakli-yatak-odasi.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mobilyaustam.github.io/galeri/banyo-lavabo-dolabi-kurulumu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/banyo-lavabo-dolabi.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mobilyaustam.github.io/galeri/10-kapakli-kemer-desenli-aynali-gardirop-kurulumu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/uzun-kemer-gardirop-usta.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/uzun-kemer-gardirop.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mobilyaustam.github.io/galeri/surgulu-aynali-gardirop-ve-yatak-kurulumu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://mobilyaustam.github.io/assets/works/org/surgulu-aynali-gardirop.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mobilyaustam.github.io/galeri/parlak-beyaz-aynali-gardirop-kurulumu/</loc>
